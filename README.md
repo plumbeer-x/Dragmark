@@ -4,6 +4,8 @@
 
 ブラウザだけで動く透かし入れツールです。 / A watermark tool that runs entirely in your browser.
 
+**▶ [ブラウザで使う / Use it in your browser](https://plumbeer-x.github.io/Dragmark/)**（インストール不要 / no installation needed）
+
 ## 日本語
 
 ### 概要
