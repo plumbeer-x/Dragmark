@@ -24,6 +24,18 @@
 
 `index.html`（または `dragmark.html`）をブラウザで開くだけです。インストールは不要です。
 
+### デスクトップにアプリみたいに置く（Windows）
+
+HTMLファイル自体のアイコンは、Windowsでは個別に変えられません。ブラウザのアイコンがそのまま表示されます。でも、ショートカットを作ればアイコンを自由に変えられます。
+
+1. `dragmark.html` と `icon-ShortCut.ico` を同じフォルダに入れて置く（後で動かさない場所がおすすめ）
+2. `dragmark.html` を右クリック →「その他のオプションを表示」→「送る」→「デスクトップ（ショートカットを作成）」
+3. デスクトップのショートカットを右クリック →「プロパティ」→「ショートカット」タブ →「アイコンの変更」
+4.「参照」で `icon-ShortCut.ico` を選んで「開く」→ OK → 適用
+5. ショートカットの名前を「DragMark」に変える
+
+元のHTMLを移動するとショートカットが切れるのと、`icon-ShortCut.ico` を消すとアイコンが戻ることがあるので、2つのファイルはセットで置いたままにしてください。
+
 ### 利用条件
 
 - 自由に使ってください。自分の利用範囲でカスタマイズ（改変）も自由です。
@@ -47,6 +59,18 @@ Load an image, drag your watermark into place, resize and rotate it, then export
 ### Usage
 
 Just open `index.html` (or `dragmark.html`) in your browser. No installation needed.
+
+### Putting it on your desktop like an app (Windows)
+
+Windows does not let you change the icon of an HTML file itself — it always shows your browser's icon. But you can change the icon of a shortcut.
+
+1. Put `dragmark.html` and `icon-ShortCut.ico` in the same folder (somewhere you will not move later)
+2. Right-click `dragmark.html` → "Show more options" → "Send to" → "Desktop (create shortcut)"
+3. Right-click the desktop shortcut → "Properties" → "Shortcut" tab → "Change Icon"
+4. Click "Browse", select `icon-ShortCut.ico`, then Open → OK → Apply
+5. Rename the shortcut to "DragMark"
+
+Note: moving the original HTML file will break the shortcut, and deleting `icon-ShortCut.ico` may make the icon revert, so keep the two files together.
 
 ### Terms of Use
 
